@@ -1,4 +1,4 @@
-# Lab 1: Document Indexing with ChromaDB 🚀
+# 1: Document Indexing with ChromaDB 🚀
 
 A beginner-friendly Python implementation demonstrating how to extract text from a 100-page product manual PDF, split it into semantic chunks, embed the text into numerical vectors, and index/search the content using **ChromaDB**, **LangChain**, and **pypdf**.
 
