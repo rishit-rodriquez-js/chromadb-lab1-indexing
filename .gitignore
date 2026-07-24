@@ -1,0 +1,29 @@
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environments
+venv/
+env/
+ENV/
+.venv/
+
+# ChromaDB local vector store (large database files)
+chroma_db/
+*.sqlite3
+
+# Generated PDF manual (keep repo lightweight)
+sample_product_manual.pdf
+
+# IDE & Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
